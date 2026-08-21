@@ -1,7 +1,8 @@
 import Link from 'next/link';
+import { ReactNode } from 'react';
 
 interface LogoProps {
-  text: string;
+  text: ReactNode;
   className?: string;
 }
 

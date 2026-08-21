@@ -2,6 +2,7 @@ import { ReactNode } from 'react';
 import Head from 'next/head';
 import Navbar from '../Navbar';
 import Footer from '../Footer';
+import { LanguageProvider } from '@/lib/i18n';
 
 interface MainLayoutProps {
   children: ReactNode;
@@ -9,23 +10,25 @@ interface MainLayoutProps {
   description?: string;
 }
 
-const MainLayout = ({ children, title = 'Technology Company Official Website', description = 'Welcome to our website · Demo only · EdgeOne Makers' }: MainLayoutProps) => {
+const MainLayout = ({ children, title = 'China-Malaysia Crossborder Property Partners', description = 'China-Malaysia Crossborder Property Partners — Your Trusted Entry Advisor for Malaysian Assets' }: MainLayoutProps) => {
   return (
-    <div className="min-h-screen bg-white">
-      <Head>
-        <title>{title} | EdgeOne Makers</title>
-        <meta name="description" content={description} />
-        <meta name="keywords" content="EdgeOne Makers, Demo only" />
-      </Head>
+    <LanguageProvider>
+      <div className="min-h-screen bg-white">
+        <Head>
+          <title>{title} | China-Malaysia Crossborder Property Partners</title>
+          <meta name="description" content={description} />
+          <meta name="keywords" content="China-Malaysia, Crossborder Property, Malaysia, Industrial Properties, Luxury Villas" />
+        </Head>
 
-      <Navbar />
+        <Navbar />
 
-      <main>
-        {children}
-      </main>
+        <main>
+          {children}
+        </main>
 
-      <Footer />
-    </div>
+        <Footer />
+      </div>
+    </LanguageProvider>
   );
 };
 
