@@ -25,21 +25,21 @@ export const BlogCard = ({ post, className = '' }: BlogCardProps) => {
           height={300}
         />
       </div>
-      <div className="flex flex-1 flex-col justify-between bg-white p-6">
+      <div className="flex flex-1 flex-col justify-between bg-gray-900 p-6">
         <div className="flex-1">
           <div className="flex items-center gap-x-4 text-xs">
-            <time dateTime={post.date} className="text-gray-500">
+            <time dateTime={post.date} className="text-gray-400">
               {post.date}
             </time>
-            <span className="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600">
+            <span className="relative z-10 rounded-full bg-gray-800 px-3 py-1.5 font-medium text-gray-300">
               {post.category}
             </span>
           </div>
           <Link href={post.href} className="mt-2 block">
-            <h3 className="text-xl font-semibold text-gray-900 hover:text-primary">
+            <h3 className="text-xl font-semibold text-white hover:text-primary">
               {post.title}
             </h3>
-            <p className="mt-3 text-base text-gray-500 line-clamp-3">
+            <p className="mt-3 text-base text-gray-400 line-clamp-3">
               {post.description}
             </p>
           </Link>

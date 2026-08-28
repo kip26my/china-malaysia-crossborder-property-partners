@@ -14,7 +14,7 @@ const HomePage: NextPage = () => {
       title="Technology Company Official Website"
       description="Welcome to our website"
     >
-      <div className="min-h-screen bg-white">
+      <div className="min-h-screen bg-black">
         <Head>
           <title>Company Website Template - Professional Enterprise Solutions</title>
           <meta name="description" content="Providing professional website solutions for enterprises, facilitating digital transformation" />

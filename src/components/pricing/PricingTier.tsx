@@ -18,29 +18,29 @@ export const PricingTier: React.FC<PricingTierProps> = ({
 }) => {
   return (
     <div
-      className={`flex flex-col justify-between rounded-3xl bg-white p-8 ring-1 ring-gray-200 xl:p-10 ${
+      className={`flex flex-col justify-between rounded-3xl bg-gray-900 p-8 ring-1 ring-gray-700 xl:p-10 ${
         featured ? 'ring-2 ring-primary shadow-xl scale-105' : 'shadow-sm'
       }`}
     >
       <div>
         <div className="flex items-center justify-between gap-x-4">
-          <h3 className="text-2xl font-bold text-gray-900">{name}</h3>
+          <h3 className="text-2xl font-bold text-white">{name}</h3>
           {featured && (
             <span className="rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold leading-5 text-primary">
               Popular
             </span>
           )}
         </div>
-        <p className="mt-4 text-sm leading-6 text-gray-600">{description}</p>
+        <p className="mt-4 text-sm leading-6 text-gray-300">{description}</p>
         <p className="mt-6 flex items-baseline gap-x-1">
-          <span className="text-4xl font-bold tracking-tight text-gray-900">
+          <span className="text-4xl font-bold tracking-tight text-white">
             ${price}
           </span>
-          <span className="text-sm font-semibold leading-6 text-gray-600">
+          <span className="text-sm font-semibold leading-6 text-gray-300">
             /month
           </span>
         </p>
-        <ul role="list" className="mt-8 space-y-3 text-sm leading-6 text-gray-600">
+        <ul role="list" className="mt-8 space-y-3 text-sm leading-6 text-gray-300">
           {features.map((feature) => (
             <li key={feature} className="flex gap-x-3">
               <CheckIcon

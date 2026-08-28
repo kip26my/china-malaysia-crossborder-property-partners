@@ -25,13 +25,13 @@ const BlogPage: NextPage<BlogPageProps> = ({ posts }) => {
     >
       <main>
         {/* Header */}
-        <div className="bg-white px-6 pt-16 pb-20 lg:px-8 lg:pt-24 lg:pb-28">
+        <div className="bg-black px-6 pt-16 pb-20 lg:px-8 lg:pt-24 lg:pb-28">
           <div className="mx-auto max-w-7xl">
             <div className="text-center">
-              <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
+              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
                 Blog
               </h1>
-              <p className="mx-auto mt-3 max-w-2xl text-xl text-gray-500 sm:mt-4">
+              <p className="mx-auto mt-3 max-w-2xl text-xl text-gray-400 sm:mt-4">
                 Latest technology trends, industry insights, and case studies
               </p>
             </div>
@@ -45,7 +45,7 @@ const BlogPage: NextPage<BlogPageProps> = ({ posts }) => {
                   className={`rounded-full px-4 py-2 text-sm font-medium ${
                     selectedCategory === category.id
                       ? "bg-primary text-white"
-                      : "bg-gray-100 text-gray-900 hover:bg-gray-200"
+                      : "bg-gray-800 text-white hover:bg-gray-700"
                   }`}
                 >
                   {category.name}

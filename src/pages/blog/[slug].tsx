@@ -19,7 +19,7 @@ const BlogPost: NextPage<BlogPostProps> = ({ article, relatedArticles }) => {
       title={`${article.title} - Technology Company Blog`}
       description={article.description}
     >
-      <div className="min-h-screen bg-white pt-20">
+      <div className="min-h-screen bg-black pt-20">
         <Head>
           <title>{`${article.title} - Technology Company Official Website`}</title>
           <meta name="description" content={article.description} />
@@ -32,7 +32,7 @@ const BlogPost: NextPage<BlogPostProps> = ({ article, relatedArticles }) => {
           <div className="mx-auto max-w-7xl px-6 pt-10 pb-16 sm:pb-24 lg:px-8">
             <Link
               href="/blog"
-              className="inline-flex items-center text-sm font-semibold text-gray-900 hover:text-primary"
+              className="inline-flex items-center text-sm font-semibold text-white hover:text-primary"
             >
               <ArrowLeftIcon className="mr-2 h-4 w-4" />
               Back to Blog List
@@ -43,20 +43,20 @@ const BlogPost: NextPage<BlogPostProps> = ({ article, relatedArticles }) => {
             {/* Article Header */}
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
               <div className="mx-auto max-w-3xl text-center">
-                <h1 className="mt-6 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                <h1 className="mt-6 text-3xl font-bold tracking-tight text-white sm:text-4xl">
                   {article.title}
                 </h1>
-                <p className="mt-6 text-lg leading-8 text-gray-600">
+                <p className="mt-6 text-lg leading-8 text-gray-300">
                   {article.description}
                 </p>
                 <div className="mt-8 flex items-center justify-center gap-x-4 text-xs">
-                  <time dateTime={article.date} className="text-gray-500">
+                  <time dateTime={article.date} className="text-gray-400">
                     {article.date}
                   </time>
-                  <span className="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600">
+                  <span className="relative z-10 rounded-full bg-gray-800 px-3 py-1.5 font-medium text-gray-300">
                     {article.category}
                   </span>
-                  <span className="text-gray-500">{article.readingTime}</span>
+                  <span className="text-gray-400">{article.readingTime}</span>
                 </div>
               </div>
             </div>
@@ -72,10 +72,10 @@ const BlogPost: NextPage<BlogPostProps> = ({ article, relatedArticles }) => {
                   height={48}
                 />
                 <div className="ml-3 text-center">
-                  <p className="text-sm font-medium text-gray-900">{article.author.name}</p>
-                  <p className="text-xs text-gray-500">{article.author.role}</p>
+                  <p className="text-sm font-medium text-white">{article.author.name}</p>
+                  <p className="text-xs text-gray-400">{article.author.role}</p>
                   {article.author.bio && (
-                    <p className="mt-1 text-sm text-gray-500">{article.author.bio}</p>
+                    <p className="mt-1 text-sm text-gray-400">{article.author.bio}</p>
                   )}
                 </div>
               </div>
@@ -96,7 +96,7 @@ const BlogPost: NextPage<BlogPostProps> = ({ article, relatedArticles }) => {
             {/* Article Content */}
             <div className="mx-auto mt-16 max-w-4xl px-6 lg:px-8">
               <div
-                className="prose prose-lg prose-primary mx-auto"
+                className="prose prose-lg prose-invert prose-primary mx-auto"
                 dangerouslySetInnerHTML={{ __html: article.content || '' }}
               />
             </div>
@@ -105,10 +105,10 @@ const BlogPost: NextPage<BlogPostProps> = ({ article, relatedArticles }) => {
           {/* Related Articles */}
           <div className="mx-auto mt-24 max-w-7xl px-6 sm:mt-32 lg:px-8 pb-16">
             <div className="mx-auto max-w-2xl text-center">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 Related Articles
               </h2>
-              <p className="mt-2 text-lg leading-8 text-gray-600">
+              <p className="mt-2 text-lg leading-8 text-gray-300">
                 Continue reading more related content
               </p>
             </div>
@@ -116,7 +116,7 @@ const BlogPost: NextPage<BlogPostProps> = ({ article, relatedArticles }) => {
               {relatedArticles.map((post) => (
                 <article
                   key={post.id}
-                  className="flex flex-col items-start justify-between rounded-2xl bg-white p-8 shadow-lg"
+                  className="flex flex-col items-start justify-between rounded-2xl bg-gray-900 p-8 shadow-lg"
                 >
                   <div className="relative w-full">
                     <Image
@@ -129,21 +129,21 @@ const BlogPost: NextPage<BlogPostProps> = ({ article, relatedArticles }) => {
                   </div>
                   <div className="max-w-xl">
                     <div className="mt-8 flex items-center gap-x-4 text-xs">
-                      <time dateTime={post.date} className="text-gray-500">
+                      <time dateTime={post.date} className="text-gray-400">
                         {post.date}
                       </time>
-                      <span className="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600">
+                      <span className="relative z-10 rounded-full bg-gray-800 px-3 py-1.5 font-medium text-gray-300">
                         {post.category}
                       </span>
                     </div>
                     <div className="group relative">
-                      <h3 className="mt-3 text-lg font-semibold leading-6 text-gray-900 group-hover:text-gray-600">
+                      <h3 className="mt-3 text-lg font-semibold leading-6 text-white group-hover:text-gray-300">
                         <Link href={post.href}>
                           <span className="absolute inset-0" />
                           {post.title}
                         </Link>
                       </h3>
-                      <p className="mt-5 line-clamp-3 text-sm leading-6 text-gray-600">
+                      <p className="mt-5 line-clamp-3 text-sm leading-6 text-gray-300">
                         {post.description}
                       </p>
                     </div>

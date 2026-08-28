@@ -60,12 +60,12 @@ export const ContactForm: React.FC<ContactFormProps> = ({
 
   if (status === 'success') {
     return (
-      <div className="mt-16 rounded-md bg-green-50 p-6 text-center">
-        <h3 className="text-lg font-semibold text-green-800">Thank you!</h3>
-        <p className="mt-2 text-green-700">Your message has been sent successfully. We will get back to you soon.</p>
+      <div className="mt-16 rounded-md bg-green-900/30 p-6 text-center">
+        <h3 className="text-lg font-semibold text-green-300">Thank you!</h3>
+        <p className="mt-2 text-green-200">Your message has been sent successfully. We will get back to you soon.</p>
         <button
           onClick={() => setStatus('idle')}
-          className="mt-4 text-sm font-medium text-green-600 hover:text-green-500"
+          className="mt-4 text-sm font-medium text-green-400 hover:text-green-300"
         >
           Send another message
         </button>
@@ -79,7 +79,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({
         <div>
           <label
             htmlFor="name"
-            className="block text-sm font-semibold leading-6 text-gray-900"
+            className="block text-sm font-semibold leading-6 text-white"
           >
             Name
           </label>
@@ -89,13 +89,13 @@ export const ContactForm: React.FC<ContactFormProps> = ({
             id="name"
             value={formData.name}
             onChange={handleChange}
-            className="mt-2 block w-full rounded-md border-0 px-3.5 py-2 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+            className="mt-2 block w-full rounded-md border-0 bg-gray-800 px-3.5 py-2 text-white shadow-sm ring-1 ring-inset ring-gray-700 placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
           />
         </div>
         <div>
           <label
             htmlFor="email"
-            className="block text-sm font-semibold leading-6 text-gray-900"
+            className="block text-sm font-semibold leading-6 text-white"
           >
             Email
           </label>
@@ -105,13 +105,13 @@ export const ContactForm: React.FC<ContactFormProps> = ({
             id="email"
             value={formData.email}
             onChange={handleChange}
-            className="mt-2 block w-full rounded-md border-0 px-3.5 py-2 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+            className="mt-2 block w-full rounded-md border-0 bg-gray-800 px-3.5 py-2 text-white shadow-sm ring-1 ring-inset ring-gray-700 placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
           />
         </div>
         <div>
           <label
             htmlFor="phone"
-            className="block text-sm font-semibold leading-6 text-gray-900"
+            className="block text-sm font-semibold leading-6 text-white"
           >
             Phone
           </label>
@@ -121,13 +121,13 @@ export const ContactForm: React.FC<ContactFormProps> = ({
             id="phone"
             value={formData.phone}
             onChange={handleChange}
-            className="mt-2 block w-full rounded-md border-0 px-3.5 py-2 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+            className="mt-2 block w-full rounded-md border-0 bg-gray-800 px-3.5 py-2 text-white shadow-sm ring-1 ring-inset ring-gray-700 placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
           />
         </div>
         <div>
           <label
             htmlFor="company"
-            className="block text-sm font-semibold leading-6 text-gray-900"
+            className="block text-sm font-semibold leading-6 text-white"
           >
             Company
           </label>
@@ -137,13 +137,13 @@ export const ContactForm: React.FC<ContactFormProps> = ({
             id="company"
             value={formData.company}
             onChange={handleChange}
-            className="mt-2 block w-full rounded-md border-0 px-3.5 py-2 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+            className="mt-2 block w-full rounded-md border-0 bg-gray-800 px-3.5 py-2 text-white shadow-sm ring-1 ring-inset ring-gray-700 placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
           />
         </div>
         <div className="sm:col-span-2">
           <label
             htmlFor="message"
-            className="block text-sm font-semibold leading-6 text-gray-900"
+            className="block text-sm font-semibold leading-6 text-white"
           >
             Message
           </label>
@@ -153,13 +153,13 @@ export const ContactForm: React.FC<ContactFormProps> = ({
             rows={4}
             value={formData.message}
             onChange={handleChange}
-            className="mt-2 block w-full rounded-md border-0 px-3.5 py-2 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
+            className="mt-2 block w-full rounded-md border-0 bg-gray-800 px-3.5 py-2 text-white shadow-sm ring-1 ring-inset ring-gray-700 placeholder:text-gray-500 focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6"
           />
         </div>
       </div>
       {status === 'error' && (
-        <div className="mt-4 rounded-md bg-red-50 p-4">
-          <p className="text-sm text-red-700">
+        <div className="mt-4 rounded-md bg-red-900/30 p-4">
+          <p className="text-sm text-red-300">
             Something went wrong. Please try again later.
           </p>
         </div>

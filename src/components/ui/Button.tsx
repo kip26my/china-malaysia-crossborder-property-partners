@@ -23,8 +23,8 @@ type ButtonProps = ButtonAsButtonProps | ButtonAsLinkProps;
 
 const baseStyles = {
   primary: 'bg-primary text-white shadow-sm hover:bg-primary/90',
-  secondary: 'bg-gray-100 text-gray-900 hover:bg-gray-200',
-  outline: 'border border-gray-300 text-gray-700 hover:bg-gray-50',
+  secondary: 'bg-gray-800 text-white hover:bg-gray-700',
+  outline: 'border border-gray-600 text-gray-200 hover:bg-gray-800',
 };
 
 const sizeStyles = {

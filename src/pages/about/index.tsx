@@ -57,7 +57,7 @@ const AboutPage: NextPage = () => {
       title="About Us - Technology Company Official Website"
       description="Learn more about our company and our mission"
     >
-      <div className="min-h-screen bg-white">
+      <div className="min-h-screen bg-black">
         <Head>
           <title>About Us - Enterprise Website</title>
           <meta
@@ -73,10 +73,10 @@ const AboutPage: NextPage = () => {
           <div className="relative isolate overflow-hidden bg-gradient-to-b from-primary/20 pt-14">
             <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
               <div className="mx-auto max-w-2xl text-center">
-                <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+                <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
                   About Us
                 </h1>
-                <p className="mt-6 text-lg leading-8 text-gray-600">
+                <p className="mt-6 text-lg leading-8 text-gray-300">
                   Dedicated to providing innovative technology solutions for enterprises, helping customers achieve digital transformation
                 </p>
               </div>
@@ -84,18 +84,18 @@ const AboutPage: NextPage = () => {
           </div>
 
           {/* Company Introduction */}
-          <div className="overflow-hidden bg-white py-24 sm:py-32">
+          <div className="overflow-hidden bg-black py-24 sm:py-32">
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
               <div className="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
                 <div className="lg:pr-8 lg:pt-4">
                   <div className="lg:max-w-lg">
-                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                    <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                       Company Introduction
                     </h2>
-                    <p className="mt-6 text-lg leading-8 text-gray-600">
+                    <p className="mt-6 text-lg leading-8 text-gray-300">
                       We are a technology company focused on enterprise digital transformation, with rich industry experience and a professional technical team. Through innovative solutions, we help enterprises improve operational efficiency and achieve business growth.
                     </p>
-                    <p className="mt-6 text-lg leading-8 text-gray-600">
+                    <p className="mt-6 text-lg leading-8 text-gray-300">
                       Since our establishment, we have consistently adhered to technology innovation as our driving force, with customer needs as our guide, providing high-quality services to numerous enterprises, earning widespread recognition and trust.
                     </p>
                   </div>
@@ -106,7 +106,7 @@ const AboutPage: NextPage = () => {
                     alt="Company Office Environment"
                     width={800}
                     height={600}
-                    className="w-full rounded-xl shadow-xl ring-1 ring-gray-400/10"
+                    className="w-full rounded-xl shadow-xl ring-1 ring-white/10"
                   />
                 </div>
               </div>
@@ -114,20 +114,20 @@ const AboutPage: NextPage = () => {
           </div>
 
           {/* Corporate Culture */}
-          <div className="bg-gray-50 py-24 sm:py-32">
+          <div className="bg-gray-900 py-24 sm:py-32">
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
               <div className="mx-auto max-w-2xl lg:mx-0">
-                <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                   Corporate Culture
                 </h2>
-                <p className="mt-6 text-lg leading-8 text-gray-600">
+                <p className="mt-6 text-lg leading-8 text-gray-300">
                   Our values guide our development direction, shaping our corporate culture
                 </p>
               </div>
-              <dl className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-8 text-base leading-7 text-gray-600 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-4">
+              <dl className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-8 text-base leading-7 text-gray-300 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-4">
                 {values.map((value) => (
                   <div key={value.name} className="relative pl-9">
-                    <dt className="inline font-semibold text-gray-900">
+                    <dt className="inline font-semibold text-white">
                       <div className="absolute left-1 top-1 h-5 w-5 text-primary">
                         <svg
                           className="h-5 w-5"
@@ -155,10 +155,10 @@ const AboutPage: NextPage = () => {
           <div className="py-24 sm:py-32">
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
               <div className="mx-auto max-w-2xl lg:mx-0">
-                <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                   Development History
                 </h2>
-                <p className="mt-6 text-lg leading-8 text-gray-600">
+                <p className="mt-6 text-lg leading-8 text-gray-300">
                   Witness our growth journey, each step a new milestone
                 </p>
               </div>
@@ -167,7 +167,7 @@ const AboutPage: NextPage = () => {
                   {milestones.map((milestone, index) => (
                     <div
                       key={milestone.year}
-                      className="relative flex flex-col gap-6 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-gray-200"
+                      className="relative flex flex-col gap-6 rounded-2xl bg-gray-900 p-6 shadow-sm ring-1 ring-gray-700"
                     >
                       <div className="flex items-center gap-x-4">
                         <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
@@ -175,11 +175,11 @@ const AboutPage: NextPage = () => {
                             {milestone.year}
                           </span>
                         </div>
-                        <h3 className="text-lg font-semibold leading-8 tracking-tight text-gray-900">
+                        <h3 className="text-lg font-semibold leading-8 tracking-tight text-white">
                           {milestone.title}
                         </h3>
                       </div>
-                      <p className="text-base leading-7 text-gray-600">
+                      <p className="text-base leading-7 text-gray-300">
                         {milestone.description}
                       </p>
                     </div>

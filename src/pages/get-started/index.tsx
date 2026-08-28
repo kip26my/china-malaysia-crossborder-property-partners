@@ -11,16 +11,16 @@ const GetStartedPage: NextPage = () => {
       title="Get Started - Technology Company Official Website"
       description="Start your digital transformation journey with us"
     >
-      <div className="min-h-screen bg-white">
+      <div className="min-h-screen bg-black">
         <main>
           {/* Hero Section */}
           <div className="relative isolate overflow-hidden bg-gradient-to-b from-primary/20 pt-14">
             <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
               <div className="mx-auto max-w-2xl text-center">
-                <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+                <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
                   Get Started
                 </h1>
-                <p className="mt-6 text-lg leading-8 text-gray-600">
+                <p className="mt-6 text-lg leading-8 text-gray-300">
                   Follow our simple steps to begin your digital transformation journey
                 </p>
               </div>
@@ -30,10 +30,10 @@ const GetStartedPage: NextPage = () => {
           {/* Steps Section */}
           <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
             <div className="mx-auto max-w-2xl lg:mx-0">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 Getting Started Steps
               </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 Follow these steps to get started with our platform
               </p>
             </div>
@@ -47,13 +47,13 @@ const GetStartedPage: NextPage = () => {
           </div>
 
           {/* Quick Start Guides */}
-          <div className="bg-gray-50 py-24 sm:py-32">
+          <div className="bg-gray-900 py-24 sm:py-32">
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
               <div className="mx-auto max-w-2xl lg:mx-0">
-                <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+                <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                   Quick Start Guides
                 </h2>
-                <p className="mt-6 text-lg leading-8 text-gray-600">
+                <p className="mt-6 text-lg leading-8 text-gray-300">
                   Helpful resources to get you started quickly
                 </p>
               </div>
@@ -62,13 +62,13 @@ const GetStartedPage: NextPage = () => {
                   <Link
                     key={guide.title}
                     href={guide.href}
-                    className="flex flex-col rounded-2xl bg-white p-8 shadow-lg ring-1 ring-gray-200 hover:ring-primary"
+                    className="flex flex-col rounded-2xl bg-gray-900 p-8 shadow-lg ring-1 ring-gray-700 hover:ring-primary"
                   >
                     <span className="text-4xl">{guide.icon}</span>
-                    <h3 className="mt-4 text-lg font-semibold text-gray-900">
+                    <h3 className="mt-4 text-lg font-semibold text-white">
                       {guide.title}
                     </h3>
-                    <p className="mt-2 flex-1 text-sm text-gray-600">
+                    <p className="mt-2 flex-1 text-sm text-gray-300">
                       {guide.description}
                     </p>
                   </Link>
@@ -80,10 +80,10 @@ const GetStartedPage: NextPage = () => {
           {/* Features List */}
           <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
             <div className="mx-auto max-w-2xl lg:mx-0">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 Platform Features
               </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 Everything you need to succeed in your digital transformation
               </p>
             </div>
@@ -95,7 +95,7 @@ const GetStartedPage: NextPage = () => {
                 {features.map((feature) => (
                   <li
                     key={feature}
-                    className="flex items-center gap-x-3 text-base text-gray-600"
+                    className="flex items-center gap-x-3 text-base text-gray-300"
                   >
                     <svg
                       className="h-5 w-5 flex-none text-primary"

@@ -10,7 +10,7 @@ module.exports = {
         primary: '#F76C5E',
         secondary: '#F68E5F',
         accent: '#324376',
-        footer: '#586BA4',
+        footer: '#2B3A67',
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],

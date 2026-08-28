@@ -25,7 +25,7 @@ const CaseStudyDetail: NextPage<CaseStudyDetailProps> = ({ caseStudy }) => {
             <div className="mb-8">
               <Link
                 href="/case-studies"
-                className="inline-flex items-center text-sm font-semibold text-gray-900 hover:text-primary"
+                className="inline-flex items-center text-sm font-semibold text-white hover:text-primary"
               >
                 <ArrowLeftIcon className="mr-2 h-4 w-4" />
                 Back to Case Studies
@@ -35,17 +35,17 @@ const CaseStudyDetail: NextPage<CaseStudyDetailProps> = ({ caseStudy }) => {
             {/* Title and Meta */}
             <div className="mx-auto max-w-2xl lg:mx-0">
               <div className="flex items-center gap-x-4 text-xs">
-                <time dateTime="2024" className="text-gray-500">
+                <time dateTime="2024" className="text-gray-400">
                   {caseStudy.duration}
                 </time>
-                <span className="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600">
+                <span className="relative z-10 rounded-full bg-gray-800 px-3 py-1.5 font-medium text-gray-300">
                   {caseStudy.industry}
                 </span>
               </div>
-              <h1 className="mt-6 text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+              <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl">
                 {caseStudy.title}
               </h1>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 {caseStudy.description}
               </p>
             </div>
@@ -66,28 +66,28 @@ const CaseStudyDetail: NextPage<CaseStudyDetailProps> = ({ caseStudy }) => {
             </div>
 
             {/* Client Info */}
-            <div className="mb-12 p-6 bg-gray-50 rounded-2xl">
-              <h2 className="text-lg font-semibold text-gray-900">Client Information</h2>
+            <div className="mb-12 p-6 bg-gray-900 rounded-2xl">
+              <h2 className="text-lg font-semibold text-white">Client Information</h2>
               <dl className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <div>
-                  <dt className="text-sm font-medium text-gray-500">Client</dt>
-                  <dd className="mt-1 text-sm text-gray-900">{caseStudy.client}</dd>
+                  <dt className="text-sm font-medium text-gray-400">Client</dt>
+                  <dd className="mt-1 text-sm text-white">{caseStudy.client}</dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-medium text-gray-500">Industry</dt>
-                  <dd className="mt-1 text-sm text-gray-900">{caseStudy.industry}</dd>
+                  <dt className="text-sm font-medium text-gray-400">Industry</dt>
+                  <dd className="mt-1 text-sm text-white">{caseStudy.industry}</dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-medium text-gray-500">Duration</dt>
-                  <dd className="mt-1 text-sm text-gray-900">{caseStudy.duration}</dd>
+                  <dt className="text-sm font-medium text-gray-400">Duration</dt>
+                  <dd className="mt-1 text-sm text-white">{caseStudy.duration}</dd>
                 </div>
               </dl>
             </div>
 
             {/* Challenge Section */}
             <div className="mb-12">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">The Challenge</h2>
-              <p className="text-base text-gray-600">
+              <h2 className="text-2xl font-bold text-white mb-6">The Challenge</h2>
+              <p className="text-base text-gray-300">
                 The client faced significant challenges in their digital transformation journey, 
                 including legacy systems, data silos, and inefficient processes that were 
                 hindering their growth and competitiveness in the market.
@@ -96,26 +96,26 @@ const CaseStudyDetail: NextPage<CaseStudyDetailProps> = ({ caseStudy }) => {
 
             {/* Solution Section */}
             <div className="mb-12">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">Our Solution</h2>
-              <p className="text-base text-gray-600">
+              <h2 className="text-2xl font-bold text-white mb-6">Our Solution</h2>
+              <p className="text-base text-gray-300">
                 We implemented a comprehensive digital transformation strategy that included:
               </p>
               <ul className="mt-4 space-y-4">
                 <li className="flex items-start">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-primary text-white">1</span>
-                  <span className="ml-4 text-base text-gray-600">
+                  <span className="ml-4 text-base text-gray-300">
                     Thorough analysis of existing systems and processes
                   </span>
                 </li>
                 <li className="flex items-start">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-primary text-white">2</span>
-                  <span className="ml-4 text-base text-gray-600">
+                  <span className="ml-4 text-base text-gray-300">
                     Custom solution development tailored to specific needs
                   </span>
                 </li>
                 <li className="flex items-start">
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-primary text-white">3</span>
-                  <span className="ml-4 text-base text-gray-600">
+                  <span className="ml-4 text-base text-gray-300">
                     Implementation of modern technology stack and best practices
                   </span>
                 </li>
@@ -124,33 +124,33 @@ const CaseStudyDetail: NextPage<CaseStudyDetailProps> = ({ caseStudy }) => {
 
             {/* Results Section */}
             <div className="mb-12">
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">Results & Impact</h2>
+              <h2 className="text-2xl font-bold text-white mb-6">Results & Impact</h2>
               <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-                <div className="rounded-lg border border-gray-200 p-6">
+                <div className="rounded-lg border border-gray-800 p-6">
                   <p className="text-2xl font-bold text-primary">40%</p>
-                  <p className="mt-2 text-base text-gray-600">Increase in operational efficiency</p>
+                  <p className="mt-2 text-base text-gray-300">Increase in operational efficiency</p>
                 </div>
-                <div className="rounded-lg border border-gray-200 p-6">
+                <div className="rounded-lg border border-gray-800 p-6">
                   <p className="text-2xl font-bold text-primary">50%</p>
-                  <p className="mt-2 text-base text-gray-600">Reduction in processing time</p>
+                  <p className="mt-2 text-base text-gray-300">Reduction in processing time</p>
                 </div>
-                <div className="rounded-lg border border-gray-200 p-6">
+                <div className="rounded-lg border border-gray-800 p-6">
                   <p className="text-2xl font-bold text-primary">30%</p>
-                  <p className="mt-2 text-base text-gray-600">Cost savings in the first year</p>
+                  <p className="mt-2 text-base text-gray-300">Cost savings in the first year</p>
                 </div>
-                <div className="rounded-lg border border-gray-200 p-6">
+                <div className="rounded-lg border border-gray-800 p-6">
                   <p className="text-2xl font-bold text-primary">95%</p>
-                  <p className="mt-2 text-base text-gray-600">Customer satisfaction rate</p>
+                  <p className="mt-2 text-base text-gray-300">Customer satisfaction rate</p>
                 </div>
               </div>
             </div>
 
             {/* CTA Section */}
-            <div className="rounded-2xl bg-gray-50 p-8 text-center">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
+            <div className="rounded-2xl bg-gray-900 p-8 text-center">
+              <h2 className="text-2xl font-bold text-white mb-4">
                 Ready to Transform Your Business?
               </h2>
-              <p className="text-base text-gray-600 mb-6">
+              <p className="text-base text-gray-300 mb-6">
                 Let us help you achieve similar results for your organization.
               </p>
               <Link

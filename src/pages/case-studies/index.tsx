@@ -14,10 +14,10 @@ const CaseStudies: NextPage = () => {
         <div className="relative isolate overflow-hidden bg-gradient-to-b from-primary/20 pt-14">
           <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
-              <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
                 Case Studies
               </h1>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 Explore how we help enterprises achieve digital transformation through real success stories
               </p>
             </div>
@@ -35,30 +35,30 @@ const CaseStudies: NextPage = () => {
                     alt={study.title}
                     width={800}
                     height={400}
-                    className="aspect-[2/1] w-full rounded-2xl bg-gray-100 object-cover"
+                    className="aspect-[2/1] w-full rounded-2xl bg-gray-800 object-cover"
                   />
-                  <div className="absolute inset-0 rounded-2xl ring-1 ring-inset ring-gray-900/10" />
+                  <div className="absolute inset-0 rounded-2xl ring-1 ring-inset ring-white/10" />
                 </div>
                 <div className="max-w-xl">
                   <div className="mt-8 flex items-center gap-x-4 text-xs">
-                    <time dateTime="2024" className="text-gray-500">
+                    <time dateTime="2024" className="text-gray-400">
                       {study.duration}
                     </time>
-                    <span className="relative z-10 rounded-full bg-gray-50 px-3 py-1.5 font-medium text-gray-600">
+                    <span className="relative z-10 rounded-full bg-gray-800 px-3 py-1.5 font-medium text-gray-300">
                       {study.industry}
                     </span>
                   </div>
                   <div className="group relative">
-                    <h3 className="mt-3 text-lg font-semibold leading-6 text-gray-900 group-hover:text-gray-600">
+                    <h3 className="mt-3 text-lg font-semibold leading-6 text-white group-hover:text-gray-300">
                       <Link href={study.href}>
                         <span className="absolute inset-0" />
                         {study.title}
                       </Link>
                     </h3>
-                    <p className="mt-5 text-sm leading-6 text-gray-600">
+                    <p className="mt-5 text-sm leading-6 text-gray-300">
                       {study.description}
                     </p>
-                    <p className="mt-3 text-sm italic text-gray-500">
+                    <p className="mt-3 text-sm italic text-gray-400">
                       Client: {study.client}
                     </p>
                   </div>

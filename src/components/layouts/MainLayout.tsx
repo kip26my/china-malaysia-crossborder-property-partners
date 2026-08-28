@@ -11,7 +11,7 @@ interface MainLayoutProps {
 
 const MainLayout = ({ children, title = 'Technology Company Official Website', description = 'Welcome to our website · Demo only · EdgeOne Makers' }: MainLayoutProps) => {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-black">
       <Head>
         <title>{title} | EdgeOne Makers</title>
         <meta name="description" content={description} />

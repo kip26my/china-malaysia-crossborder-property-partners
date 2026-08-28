@@ -33,7 +33,7 @@ const JobDetail: NextPage<JobDetailProps> = ({ job }) => {
         <div className="mx-auto max-w-7xl px-6 pt-10 pb-16 sm:pb-24 lg:px-8">
           <Link
             href="/careers"
-            className="inline-flex items-center text-sm font-semibold text-gray-900 hover:text-primary"
+            className="inline-flex items-center text-sm font-semibold text-white hover:text-primary"
           >
             <ArrowLeftIcon className="mr-2 h-4 w-4" />
             Back to Careers
@@ -43,24 +43,24 @@ const JobDetail: NextPage<JobDetailProps> = ({ job }) => {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-3xl">
             {/* Job Header */}
-            <div className="border-b border-gray-200 pb-10">
-              <h1 className="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+            <div className="border-b border-gray-800 pb-10">
+              <h1 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 {job.title}
               </h1>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 {job.description}
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <div className="flex items-center text-sm text-gray-500">
-                  <BriefcaseIcon className="mr-1.5 h-5 w-5 flex-shrink-0 text-gray-400" />
+                <div className="flex items-center text-sm text-gray-400">
+                  <BriefcaseIcon className="mr-1.5 h-5 w-5 flex-shrink-0 text-gray-500" />
                   {job.department}
                 </div>
-                <div className="flex items-center text-sm text-gray-500">
-                  <MapPinIcon className="mr-1.5 h-5 w-5 flex-shrink-0 text-gray-400" />
+                <div className="flex items-center text-sm text-gray-400">
+                  <MapPinIcon className="mr-1.5 h-5 w-5 flex-shrink-0 text-gray-500" />
                   {job.location}
                 </div>
-                <div className="flex items-center text-sm text-gray-500">
-                  <ClockIcon className="mr-1.5 h-5 w-5 flex-shrink-0 text-gray-400" />
+                <div className="flex items-center text-sm text-gray-400">
+                  <ClockIcon className="mr-1.5 h-5 w-5 flex-shrink-0 text-gray-500" />
                   {job.type}
                 </div>
                 <div className="flex items-center text-sm text-primary font-semibold">
@@ -74,10 +74,10 @@ const JobDetail: NextPage<JobDetailProps> = ({ job }) => {
             <div className="mt-16 grid gap-16">
               {/* Responsibilities */}
               <section>
-                <h2 className="text-2xl font-bold tracking-tight text-gray-900">
+                <h2 className="text-2xl font-bold tracking-tight text-white">
                   Responsibilities
                 </h2>
-                <ul role="list" className="mt-8 space-y-4 text-gray-600">
+                <ul role="list" className="mt-8 space-y-4 text-gray-300">
                   {job.responsibilities.map((item, index) => (
                     <li key={index} className="flex gap-x-3">
                       <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-primary text-white text-sm">
@@ -91,16 +91,16 @@ const JobDetail: NextPage<JobDetailProps> = ({ job }) => {
 
               {/* Requirements */}
               <section>
-                <h2 className="text-2xl font-bold tracking-tight text-gray-900">
+                <h2 className="text-2xl font-bold tracking-tight text-white">
                   Requirements
                 </h2>
                 <div className="mt-8 space-y-12">
                   {job.requirements.map((requirement, index) => (
                     <div key={index}>
-                      <h3 className="text-lg font-semibold text-gray-900">
+                      <h3 className="text-lg font-semibold text-white">
                         {requirement.title}
                       </h3>
-                      <ul role="list" className="mt-4 space-y-4 text-gray-600">
+                      <ul role="list" className="mt-4 space-y-4 text-gray-300">
                         {requirement.items.map((item, itemIndex) => (
                           <li key={itemIndex} className="flex gap-x-3">
                             <span className="flex h- w-6 shrink-0 items-center justify-center rounded-lg border border-primary text-primary text-sm mt-1">
@@ -117,7 +117,7 @@ const JobDetail: NextPage<JobDetailProps> = ({ job }) => {
 
               {/* Benefits */}
               <section>
-                <h2 className="text-2xl font-bold tracking-tight text-gray-900">
+                <h2 className="text-2xl font-bold tracking-tight text-white">
                   Benefits
                 </h2>
                 <div className="mt-8 grid gap-8 sm:grid-cols-2">
@@ -129,10 +129,10 @@ const JobDetail: NextPage<JobDetailProps> = ({ job }) => {
                           <Icon className="h-6 w-6 text-primary" aria-hidden="true" />
                         </div>
                         <div>
-                          <h3 className="text-lg font-semibold text-gray-900">
+                          <h3 className="text-lg font-semibold text-white">
                             {benefit.title}
                           </h3>
-                          <p className="mt-2 text-gray-600">{benefit.description}</p>
+                          <p className="mt-2 text-gray-300">{benefit.description}</p>
                         </div>
                       </div>
                     );

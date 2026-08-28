@@ -15,7 +15,7 @@ interface StepCardProps {
 
 export const StepCard = ({ step, className = '' }: StepCardProps) => {
   return (
-    <div className={`relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-lg ${className}`}>
+    <div className={`relative flex flex-col overflow-hidden rounded-2xl bg-gray-900 shadow-lg ${className}`}>
       <div className="flex-shrink-0">
         <Image
           className="h-48 w-full object-cover"
@@ -31,11 +31,11 @@ export const StepCard = ({ step, className = '' }: StepCardProps) => {
             <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white">
               {step.id}
             </span>
-            <h3 className="ml-3 text-xl font-semibold text-gray-900">
+            <h3 className="ml-3 text-xl font-semibold text-white">
               {step.title}
             </h3>
           </div>
-          <p className="mt-3 text-base text-gray-500">
+          <p className="mt-3 text-base text-gray-400">
             {step.description}
           </p>
         </div>

@@ -71,7 +71,7 @@ const features = [
 
 const Services: NextPage = () => {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-black">
       <Head>
         <title>Service Introduction - Enterprise Website</title>
         <meta
@@ -87,10 +87,10 @@ const Services: NextPage = () => {
         <div className="relative isolate overflow-hidden bg-gradient-to-b from-primary/20 pt-14">
           <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
-              <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
                 Service Introduction
               </h1>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 Provides professional digital solutions to help enterprises achieve transformation and upgrading
               </p>
             </div>
@@ -98,13 +98,13 @@ const Services: NextPage = () => {
         </div>
 
         {/* Service Features */}
-        <div className="bg-white py-24 sm:py-32">
+        <div className="bg-black py-24 sm:py-32">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl lg:text-center">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 Service Features
               </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 We always adhere to customer needs-oriented, providing professional and reliable services
               </p>
             </div>
@@ -112,10 +112,10 @@ const Services: NextPage = () => {
               <dl className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-4">
                 {features.map((feature) => (
                   <div key={feature.name} className="flex flex-col">
-                    <dt className="text-lg font-semibold leading-7 text-gray-900">
+                    <dt className="text-lg font-semibold leading-7 text-white">
                       {feature.name}
                     </dt>
-                    <dd className="mt-4 flex flex-auto flex-col text-base leading-7 text-gray-600">
+                    <dd className="mt-4 flex flex-auto flex-col text-base leading-7 text-gray-300">
                       <p className="flex-auto">{feature.description}</p>
                     </dd>
                   </div>
@@ -126,13 +126,13 @@ const Services: NextPage = () => {
         </div>
 
         {/* Service List */}
-        <div className="bg-gray-50 py-24 sm:py-32">
+        <div className="bg-gray-900 py-24 sm:py-32">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl lg:text-center">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
                 Our Services
               </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 Provides comprehensive enterprise digital solutions
               </p>
             </div>
@@ -140,7 +140,7 @@ const Services: NextPage = () => {
               {services.map((service) => (
                 <article
                   key={service.id}
-                  className="flex flex-col items-start rounded-2xl bg-white p-8 shadow-lg"
+                  className="flex flex-col items-start rounded-2xl bg-gray-900 p-8 shadow-lg"
                 >
                   <div className="relative w-full">
                     <Image
@@ -153,22 +153,22 @@ const Services: NextPage = () => {
                   </div>
                   <div className="max-w-xl">
                     <div className="mt-8 flex items-center gap-x-4 text-xs">
-                      <h3 className="text-2xl font-bold text-gray-900">
+                      <h3 className="text-2xl font-bold text-white">
                         {service.name}
                       </h3>
                     </div>
-                    <p className="mt-4 text-base leading-7 text-gray-600">
+                    <p className="mt-4 text-base leading-7 text-gray-300">
                       {service.description}
                     </p>
                     <div className="mt-8">
-                      <h4 className="text-sm font-semibold text-gray-900">
+                      <h4 className="text-sm font-semibold text-white">
                         Key Content：
                       </h4>
                       <ul className="mt-2 space-y-2">
                         {service.features.map((feature) => (
                           <li
                             key={feature}
-                            className="flex items-center text-sm text-gray-600"
+                            className="flex items-center text-sm text-gray-300"
                           >
                             <svg
                               className="mr-2 h-4 w-4 text-primary"

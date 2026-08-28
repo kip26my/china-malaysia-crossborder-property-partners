@@ -7,13 +7,13 @@ const Careers = () => {
   const featuredJobs = jobPosts.slice(0, 3);
 
   return (
-    <div className="bg-gray-50 py-24 sm:py-32">
+    <div className="bg-gray-900 py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Join Us
           </h2>
-          <p className="mt-2 text-lg leading-8 text-gray-600">
+          <p className="mt-2 text-lg leading-8 text-gray-300">
             With an excellent team, creating extraordinary value
           </p>
         </div>
@@ -22,16 +22,16 @@ const Careers = () => {
             {featuredJobs.map((position) => (
               <div
                 key={position.id}
-                className="group relative flex items-center space-x-6 rounded-lg bg-white p-6 shadow-sm hover:shadow-md transition-shadow"
+                className="group relative flex items-center space-x-6 rounded-lg bg-gray-800 p-6 shadow-sm hover:shadow-md transition-shadow"
               >
                 <div className="flex-auto">
-                  <h3 className="font-semibold text-gray-900">
+                  <h3 className="font-semibold text-white">
                     <Link href={position.href}>
                       <span className="absolute inset-0" />
                       {position.title}
                     </Link>
                   </h3>
-                  <div className="mt-1 flex items-center gap-x-4 text-sm leading-6 text-gray-600">
+                  <div className="mt-1 flex items-center gap-x-4 text-sm leading-6 text-gray-300">
                     <div className="flex items-center gap-x-1">
                       <span>{position.department}</span>
                       <span className="mx-1">·</span>
@@ -42,7 +42,7 @@ const Careers = () => {
                   </div>
                 </div>
                 <svg
-                  className="h-5 w-5 flex-none text-gray-400 group-hover:text-gray-600"
+                  className="h-5 w-5 flex-none text-gray-500 group-hover:text-gray-300"
                   viewBox="0 0 20 20"
                   fill="currentColor"
                   aria-hidden="true"

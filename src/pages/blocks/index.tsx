@@ -40,7 +40,7 @@ const BlocksPage: NextPage<BlocksPageProps> = ({ samplePost }) => {
       title="UI Blocks - Technology Company Official Website"
       description="UI component blocks showcase"
     >
-      <div className="min-h-screen bg-white">
+      <div className="min-h-screen bg-black">
         <Head>
           <title>UI Blocks - Enterprise Website</title>
           <meta
@@ -54,10 +54,10 @@ const BlocksPage: NextPage<BlocksPageProps> = ({ samplePost }) => {
         <main className="py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl lg:text-center">
-              <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+              <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
                 UI Blocks
               </h1>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-300">
                 Collection of reusable UI components and blocks used across the website
               </p>
             </div>
@@ -131,7 +131,7 @@ const BlocksPage: NextPage<BlocksPageProps> = ({ samplePost }) => {
                 {/* Secondary Button */}
                 <div>
                   <h3 className="text-xl font-semibold mb-4">Secondary Button</h3>
-                  <button className="rounded-md bg-white px-3.5 py-2.5 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50">
+                  <button className="rounded-md bg-gray-800 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm ring-1 ring-inset ring-gray-700 hover:bg-gray-700">
                     Secondary Action
                   </button>
                 </div>
@@ -139,7 +139,7 @@ const BlocksPage: NextPage<BlocksPageProps> = ({ samplePost }) => {
                 {/* Text Button */}
                 <div>
                   <h3 className="text-xl font-semibold mb-4">Text Button</h3>
-                  <button className="text-sm font-semibold leading-6 text-gray-900">
+                  <button className="text-sm font-semibold leading-6 text-white">
                     Text Action <span aria-hidden="true">→</span>
                   </button>
                 </div>
@@ -159,7 +159,7 @@ const BlocksPage: NextPage<BlocksPageProps> = ({ samplePost }) => {
             <div className="py-12">
               <div className="mx-auto max-w-7xl">
                 <h2 className="text-2xl font-bold mb-6">Sample Feature</h2>
-                <div className="flex items-center gap-x-3 text-base text-gray-600">
+                <div className="flex items-center gap-x-3 text-base text-gray-300">
                   <svg
                     className="h-5 w-5 flex-none text-primary"
                     viewBox="0 0 20 20"
@@ -181,11 +181,11 @@ const BlocksPage: NextPage<BlocksPageProps> = ({ samplePost }) => {
             <div className="py-12">
               <div className="mx-auto max-w-7xl">
                 <h2 className="text-2xl font-bold mb-6">Sample Benefit</h2>
-                <div className="rounded-2xl bg-gray-50 p-8 ring-1 ring-gray-200 max-w-md">
-                  <h3 className="text-lg font-semibold leading-8 text-gray-900">
+                <div className="rounded-2xl bg-gray-900 p-8 ring-1 ring-gray-700 max-w-md">
+                  <h3 className="text-lg font-semibold leading-8 text-white">
                     {sampleBenefit.title}
                   </h3>
-                  <p className="mt-4 text-base leading-7 text-gray-600">
+                  <p className="mt-4 text-base leading-7 text-gray-300">
                     {sampleBenefit.description}
                   </p>
                 </div>
@@ -341,15 +341,15 @@ const BlocksPage: NextPage<BlocksPageProps> = ({ samplePost }) => {
                       <ul className="list-group">
                         <li>
                           <span>List item one</span>
-                          <span className="text-gray-500">Details</span>
+                          <span className="text-gray-400">Details</span>
                         </li>
                         <li>
                           <span>List item two</span>
-                          <span className="text-gray-500">Details</span>
+                          <span className="text-gray-400">Details</span>
                         </li>
                         <li>
                           <span>List item three</span>
-                          <span className="text-gray-500">Details</span>
+                          <span className="text-gray-400">Details</span>
                         </li>
                       </ul>
                     </div>

@@ -16,10 +16,10 @@ const CareersPage: NextPage = () => {
       <div className="relative isolate overflow-hidden bg-gradient-to-b from-primary/20 pt-14">
         <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+            <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
               Join Our Team
             </h1>
-            <p className="mt-6 text-lg leading-8 text-gray-600">
+            <p className="mt-6 text-lg leading-8 text-gray-300">
               We're looking for passionate individuals to help us build the future of digital transformation.
             </p>
           </div>
@@ -29,10 +29,10 @@ const CareersPage: NextPage = () => {
       {/* Benefits Section */}
       <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Why Join Us
           </h2>
-          <p className="mt-6 text-lg leading-8 text-gray-600">
+          <p className="mt-6 text-lg leading-8 text-gray-300">
             We offer competitive benefits and a supportive work environment to help you thrive.
           </p>
         </div>
@@ -41,12 +41,12 @@ const CareersPage: NextPage = () => {
             {simpleBenefits.map((benefit, index) => (
               <div
                 key={index}
-                className="rounded-2xl bg-gray-50 p-8 ring-1 ring-gray-200"
+                className="rounded-2xl bg-gray-900 p-8 ring-1 ring-gray-700"
               >
-                <h3 className="text-lg font-semibold leading-8 text-gray-900">
+                <h3 className="text-lg font-semibold leading-8 text-white">
                   {benefit.name}
                 </h3>
-                <p className="mt-4 text-base leading-7 text-gray-600">
+                <p className="mt-4 text-base leading-7 text-gray-300">
                   {benefit.description}
                 </p>
               </div>
@@ -58,10 +58,10 @@ const CareersPage: NextPage = () => {
       {/* Open Positions Section */}
       <div className="mx-auto max-w-7xl px-6 pb-24 sm:pb-32 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
             Open Positions
           </h2>
-          <p className="mt-6 text-lg leading-8 text-gray-600">
+          <p className="mt-6 text-lg leading-8 text-gray-300">
             Find your next opportunity and make an impact with us.
           </p>
         </div>

@@ -10,23 +10,23 @@ export default function JobItem({ position }: { position: any }) {
     <Link
       key={position.id}
       href={position.href}
-      className="group relative flex items-center space-x-6 rounded-lg border p-6 hover:bg-gray-50"
+      className="group relative flex items-center space-x-6 rounded-lg border border-gray-800 p-6 hover:bg-gray-800"
     >
       <div className="flex-auto">
-        <h3 className="font-semibold text-gray-900 group-hover:text-primary">
+        <h3 className="font-semibold text-white group-hover:text-primary">
           {position.title}
         </h3>
         <div className="mt-3 flex flex-wrap items-center gap-4">
-          <div className="flex items-center text-sm text-gray-500">
-            <BriefcaseIcon className="mr-1.5 h-4 w-4 flex-shrink-0 text-gray-400" />
+          <div className="flex items-center text-sm text-gray-400">
+            <BriefcaseIcon className="mr-1.5 h-4 w-4 flex-shrink-0 text-gray-500" />
             {position.department}
           </div>
-          <div className="flex items-center text-sm text-gray-500">
-            <MapPinIcon className="mr-1.5 h-4 w-4 flex-shrink-0 text-gray-400" />
+          <div className="flex items-center text-sm text-gray-400">
+            <MapPinIcon className="mr-1.5 h-4 w-4 flex-shrink-0 text-gray-500" />
             {position.location}
           </div>
-          <div className="flex items-center text-sm text-gray-500">
-            <UserIcon className="mr-1.5 h-4 w-4 flex-shrink-0 text-gray-400" />
+          <div className="flex items-center text-sm text-gray-400">
+            <UserIcon className="mr-1.5 h-4 w-4 flex-shrink-0 text-gray-500" />
             {position.level}
           </div>
           <span className="inline-flex items-center rounded-md bg-primary/10 px-2 py-1 text-xs font-medium text-primary">
@@ -35,7 +35,7 @@ export default function JobItem({ position }: { position: any }) {
         </div>
       </div>
       <svg
-        className="h-5 w-5 flex-none text-gray-400 group-hover:text-primary"
+        className="h-5 w-5 flex-none text-gray-500 group-hover:text-primary"
         viewBox="0 0 20 20"
         fill="currentColor"
         aria-hidden="true"

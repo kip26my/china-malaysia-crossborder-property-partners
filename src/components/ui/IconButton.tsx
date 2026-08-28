@@ -10,7 +10,7 @@ export const IconButton = ({ icon: Icon, label, className = '', ...props }: Icon
   return (
     <button
       type="button"
-      className={`-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700 hover:text-gray-900 transition-colors duration-200 ${className}`}
+      className={`-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-300 hover:text-white transition-colors duration-200 ${className}`}
       {...props}
     >
       <span className="sr-only">{label}</span>

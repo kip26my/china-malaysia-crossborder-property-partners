@@ -20,12 +20,12 @@ export const NavLink = ({ href, children, className = '', onClick, variant = 'de
 
   const activeStyles = {
     desktop: 'text-primary',
-    mobile: 'bg-gray-50 text-primary',
+    mobile: 'bg-gray-800 text-primary',
   };
 
   const inactiveStyles = {
-    desktop: 'text-gray-900 hover:text-primary/80',
-    mobile: 'text-gray-900 hover:bg-gray-50',
+    desktop: 'text-white hover:text-primary/80',
+    mobile: 'text-white hover:bg-gray-800',
   };
 
   const styles = `${baseStyles[variant]} ${isActive ? activeStyles[variant] : inactiveStyles[variant]} ${className}`;

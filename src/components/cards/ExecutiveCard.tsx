@@ -17,11 +17,11 @@ export const ExecutiveCard = ({ name, role, bio, imageUrl }: ExecutiveCardProps)
         height={400}
         className="aspect-[3/3] w-full rounded-2xl object-cover"
       />
-      <h3 className="mt-6 text-lg font-semibold leading-8 text-gray-900">
+      <h3 className="mt-6 text-lg font-semibold leading-8 text-white">
         {name}
       </h3>
       <p className="text-base leading-7 text-primary">{role}</p>
-      <p className="mt-4 text-base leading-7 text-gray-600">
+      <p className="mt-4 text-base leading-7 text-gray-300">
         {bio}
       </p>
     </li>

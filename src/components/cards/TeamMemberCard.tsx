@@ -16,7 +16,7 @@ export const TeamMemberCard = ({ name, role, imageUrl }: TeamMemberCardProps) =>
         height={300}
         className="aspect-[1/1] w-full rounded-2xl object-cover"
       />
-      <h3 className="mt-6 text-base font-semibold leading-7 text-gray-900">
+      <h3 className="mt-6 text-base font-semibold leading-7 text-white">
         {name}
       </h3>
       <p className="text-sm leading-6 text-primary">{role}</p>
